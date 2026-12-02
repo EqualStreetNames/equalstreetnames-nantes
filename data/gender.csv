@@ -180,7 +180,6 @@ name,source,gender,wikidata,type
 "Boulevard de Stalingrad",wikidata,-,Q38789;Q914,relation+way
 "Boulevard de Vendée",wikidata,-,Q12798,way
 "Boulevard de l'Égalité",wikidata,-,Q113453;Q251583,relation+way
-"Boulevard de l'Estuaire",wikidata,-,Q3059070,relation+way
 "Boulevard de l'Europe",wikidata,-,Q46,relation
 "Boulevard de la Beaujoire",wikidata,-,Q16304198,relation+way
 "Boulevard de la Fraternité",wikidata,-,Q251583;Q5868822,relation+way
@@ -283,7 +282,7 @@ Médiathèque,wikidata,-,Q16509013,relation
 "Route de Clisson",wikidata,-,Q383472,relation+way
 "Route de La Chapelle sur Erdre",wikidata,-,Q681819,relation+way
 "Route de Paris",wikidata,-,Q90,relation+way
-"Route de Roche Maurice",wikidata,-,Q113465701,relation
+"Route de Roche Maurice",wikidata,-,Q113465701,relation+way
 "Route de Saint-Joseph",wikidata,-,Q24936825,relation+way
 "Route de Sainte-Luce",wikidata,-,Q657190,relation+way
 "Route de Vannes",wikidata,-,Q6593,relation
@@ -828,7 +827,6 @@ Médiathèque,wikidata,-,Q16509013,relation
 "Avenue Sergent Bobillot",wikidata,M,Q26270191,relation
 "Avenue Socrate",wikidata,M,Q913,relation
 "Avenue Théodore Botrel",wikidata,M,Q2773178,relation
-"Avenue Victor Hugo",wikidata,M,Q535,way
 "Avenue Yves Even",wikidata,M,Q121033331,relation
 "Avenue des Frères Bauquin",wikidata,M,Q136396362,relation
 "Avenue du Docteur Schweitzer",wikidata,M,Q49325,relation
@@ -943,7 +941,6 @@ Médiathèque,wikidata,-,Q16509013,relation
 "Place Félix Fournier",wikidata,M,Q3092439,relation+way
 "Place François Dollier de Casson",wikidata,M,Q1751145,relation+way
 "Place François II",wikidata,M,Q132548,relation
-"Place Général-Sarrail",wikidata,M,Q176522,way
 "Place George Washington",wikidata,M,Q23,relation
 "Place Graslin",wikidata,M,Q3166480,relation
 "Place Henry Rey",wikidata,M,Q3131902,relation

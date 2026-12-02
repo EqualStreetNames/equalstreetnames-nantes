@@ -418,6 +418,7 @@ Beaujoire,,,,way
 "Boulevard de Launay",,,,relation
 "Boulevard de Longchamp",,,,relation+way
 "Boulevard de Sarrebruck",,,,relation
+"Boulevard de l'Estuaire",,,,relation
 "Boulevard de la Chauvinière",,,,relation+way
 "Boulevard de la Loire",,,,relation
 "Boulevard de la Louetrie",,,,relation
@@ -520,7 +521,7 @@ Beaujoire,,,,way
 "Chemin du Bois des Anses",,,,way
 "Chemin du Buron",,,,relation
 "Chemin du Buzard",,,,way
-"Chemin du Cellier",,,,relation
+"Chemin du Cellier",,,,relation+way
 "Chemin du Champ Lucet",,,,relation
 "Chemin du Château de l'Aubinière",,,,relation+way
 "Chemin du Clocher",,,,way
@@ -1666,7 +1667,7 @@ L’Océane,,,,way
 "Rue du Port Garnier",,,,relation
 "Rue du Port Guichard",,,,relation
 "Rue du Port au Vin",,,,relation
-"Rue du Port des Charrettes",,,,relation
+"Rue du Port des Charrettes",,,,relation+way
 "Rue du Pouldu",,,,relation
 "Rue du Pouliguen",,,,relation
 "Rue du Pré Gauchet",,,,relation
@@ -1722,3 +1723,4 @@ L’Océane,,,,way
 "Venelle des Gohards",,,,relation
 "Venelle des Hirondelles",,,,relation
 "Villa Cassard",,,,way
+"rue du fort",,,,way
